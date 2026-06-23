@@ -1,0 +1,84 @@
+/* ============================================================
+   Lean & QMS Platform – Custom CSS
+   ============================================================ */
+
+/* Status select color coding */
+select.status-select option[value="PASSED"]      { background: #166534; color: #fff; }
+select.status-select option[value="WARNING"]     { background: #92400e; color: #fff; }
+select.status-select option[value="FAILED"]      { background: #7f1d1d; color: #fff; }
+select.status-select option[value="BOTTLENECK"]  { background: #4c1d95; color: #fff; }
+select.status-select option[value="HIGH WASTE"]  { background: #7c2d12; color: #fff; }
+select.status-select option[value="MODERATE"]    { background: #713f12; color: #fff; }
+select.status-select option[value="PARTIAL"]     { background: #1e3a5f; color: #fff; }
+select.status-select option[value="IDEA"]        { background: #134e4a; color: #fff; }
+
+/* Progress bar */
+.progress-bar-fill {
+    transition: width 0.5s ease;
+}
+
+/* Drag handle */
+.drag-handle { cursor: grab; }
+.drag-handle:active { cursor: grabbing; }
+
+/* Sortable ghost */
+.sortable-ghost {
+    opacity: 0.4;
+    background: #1e293b;
+}
+
+/* Flash message */
+.flash-message {
+    animation: slideDown 0.3s ease forwards;
+}
+@keyframes slideDown {
+    from { transform: translateY(-16px); opacity: 0; }
+    to   { transform: translateY(0); opacity: 1; }
+}
+
+/* Spinner */
+.spinner {
+    width: 18px; height: 18px;
+    border: 2px solid rgba(255,255,255,0.2);
+    border-top-color: #2dd4bf;
+    border-radius: 50%;
+    animation: spin 0.7s linear infinite;
+    display: inline-block;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* Stat card gradient border */
+.stat-card {
+    position: relative;
+    overflow: hidden;
+}
+.stat-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #14b8a6, #0ea5e9);
+}
+
+/* Table row hover */
+.data-table tbody tr:hover {
+    background: rgba(30, 41, 59, 0.6);
+}
+
+/* Inline editable cell */
+.inline-edit-cell select {
+    background: transparent;
+    border: none;
+    outline: none;
+    color: inherit;
+    font-size: inherit;
+    cursor: pointer;
+    padding: 0;
+}
+.inline-edit-cell select:focus {
+    background: #1e293b;
+    border-radius: 4px;
+    padding: 2px 6px;
+}
